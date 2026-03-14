@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Savdo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/3081/3081559.png">
+</head>
+<body>
+
+<div class="app-container">
+    <header>
+        <h1>Mening Omborim</h1>
+    </header>
+
+    <div class="stat-card">
+        <span class="label">Hozirgi qoldiq</span>
+        <div id="stockCount">0</div>
+    </div>
+
+    <div class="action-card">
+        <div class="input-group">
+            <input type="number" id="sellAmount" value="1" min="1">
+            <button id="sellBtn">SOTISH</button>
+        </div>
+    </div>
+
+    <div class="admin-card">
+        <input type="number" id="newStock" placeholder="Ombor sonini o'rnatish">
+        <button onclick="setStock()">Yangilash</button>
+    </div>
+
+    <div class="history-section">
+        <h3>Oxirgi sotuvlar</h3>
+        <ul id="historyList"></ul>
+        <button onclick="clearHistory()" class="clear-btn">Tarixni o'chirish</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
